@@ -100,6 +100,7 @@
         # pixieditor = pkgs.callPackage ./pkgs/pixieditor/package.nix { };
         kitty = pkgs.callPackage ./pkgs/kitty/package.nix { };
         llama-cpp-vulkan = pkgs.callPackage ./pkgs/llama-cpp/package.nix { vulkanSupport = true; };
+        stable-diffusion-cpp-vulkan = pkgs.callPackage ./pkgs/stable-diffusion-cpp { vulkanSupport = true; };
         # open-jai = pkgs.callPackage ./pkgs/open-jai { };
 
       };
@@ -125,6 +126,7 @@
           kitty
           luciole
           llama-cpp-vulkan
+          stable-diffusion-cpp-vulkan
           # open-jai
           ;
         default = nimony;
