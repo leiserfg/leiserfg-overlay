@@ -58,21 +58,21 @@
 with python3Packages;
 buildPythonApplication rec {
   pname = "kitty";
-  version = "0.51.1";
+  version = "nightly-unstable-2026-12-02";
   pyproject = false;
 
   src = fetchFromGitHub {
     owner = "kovidgoyal";
     repo = "kitty";
-    rev = "3bebcee55e374601d1f1a88cf7ac78834382a5a0"; # master
-    hash = "sha256-vyPB6yK4NBjph8hipMMhnD6RyFlz0bASFTd2GOJuOnI=";
+    rev = "4e32b6e1ce8bf65b53d2c83e397fa9d0181fc27c"; # master
+    hash = "sha256-HgBHqwIxCk1QMAK4zhgS/kLH1mlD+lLW8/QbV/ZhAEE=";
   };
 
   goModules =
     (buildGoModule.override { go = go_1_27; } {
       pname = "kitty-go-modules";
       inherit src version;
-      vendorHash = "sha256-fur8v4/MaorI7oPgzAUOD3TLIu2dNi3zZY60dL1gUoY=";
+      vendorHash = "sha256-LW5N50j0mwtW8hcJCg+gDFlr3xplIPPLZ3uQ3TtsGFs=";
     }).goModules;
 
   buildInputs = [
