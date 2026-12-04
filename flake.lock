@@ -43,10 +43,10 @@
     "nimony": {
       "flake": false,
       "locked": {
-        "lastModified": 1796370649,
-        "narHash": "sha256-POZ/3IgFCpwfyO50Gf0qiOwyutaalgzOQ4NM6kb9rbc=",
+        "lastModified": 1796379494,
+        "narHash": "sha256-aWyMEB61lFSP0X6aN2L/73lbvXbwm3QK/hTcC4c6294=",
         "ref": "refs/heads/master",
-        "rev": "ac5ae5fd05c74d74d96bc5e7f639f7253a63e447",
+        "rev": "c2fbdfceba7249aafc367408e2e15d2b9c9cb9c4",
         "shallow": true,
         "submodules": true,
         "type": "git",
