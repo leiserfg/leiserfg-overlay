@@ -115,8 +115,8 @@ effectiveStdenv.mkDerivation (finalAttrs: {
   src = fetchFromGitHub {
     owner = "ggml-org";
     repo = "llama.cpp";
-    rev = "ca123ba76311290ec6ab041dd2058fed8d9f03d2";
-    hash = "sha256-BznolnujWCE54MN51Yik+9TjhJ+jqJBCMLvcCcTplvE=";
+    rev = "1579b02545274244eb159d204218d8dfab37baf0";
+    hash = "sha256-TbaztJwADE4M3BsdAQ/tz44UuzHWDRU6uWZWInzjgLw=";
   };
 
   nativeBuildInputs = [
@@ -161,7 +161,7 @@ effectiveStdenv.mkDerivation (finalAttrs: {
   ];
 
   npmRoot = "ui/apps/chat";
-  npmDepsHash = "sha256-A0KFXyMoHXyz6fcqCB4unwAJTLwgcr3BzfT8ULgKcNk=";
+  npmDepsHash = "sha256-ogXf1Ay3TnCLbkMcXVHdZhxL3PzJdlMT+RyXpcy/Qrw=";
   npmDeps = fetchNpmDeps {
     name = "${finalAttrs.pname}-${finalAttrs.version}-npm-deps";
     inherit (finalAttrs) src;

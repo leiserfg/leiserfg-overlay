@@ -7,10 +7,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796066263,
-        "narHash": "sha256-9TEP+jaVLcuU+w/3wOyfYvJjeR4WQrrcjnu41C+FgJo=",
+        "lastModified": 1796349746,
+        "narHash": "sha256-8qRaWb6zlTNtE8VqUDfF4P7pDaUX28mzwXPzgXFaDt4=",
         "ref": "refs/heads/main",
-        "rev": "e71d5fd8811ce96d6d14628bdba4526d2682282b",
+        "rev": "0c276c85a07aad54c3bae41800bb303b201f97b0",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/noctalia-dev/luciole"
@@ -24,10 +24,10 @@
     "nativenif": {
       "flake": false,
       "locked": {
-        "lastModified": 1795791679,
-        "narHash": "sha256-hI1QCtnru+jQN/KDROXcwEFAVNTR9+HdRxxClNfCsh4=",
+        "lastModified": 1796370868,
+        "narHash": "sha256-+bnFtdU6cYva3VlpGsJkYvqY8Ky06FBzgSD3B7DhQSw=",
         "ref": "refs/heads/master",
-        "rev": "1ebff4a817a2f4340da54c64cc07289297ae6a3c",
+        "rev": "d0525c6123d40cd47da89eebf5718268e46e1a3f",
         "shallow": true,
         "submodules": true,
         "type": "git",
@@ -43,10 +43,10 @@
     "nimony": {
       "flake": false,
       "locked": {
-        "lastModified": 1795875478,
-        "narHash": "sha256-7ueOse7wV1U3W5bgd8PrNqkWG9qQDTAt5Sy6dpu0LHM=",
+        "lastModified": 1796370649,
+        "narHash": "sha256-POZ/3IgFCpwfyO50Gf0qiOwyutaalgzOQ4NM6kb9rbc=",
         "ref": "refs/heads/master",
-        "rev": "c1f4a91fc1acca0a9cda192b6f80e9cafe97d041",
+        "rev": "ac5ae5fd05c74d74d96bc5e7f639f7253a63e447",
         "shallow": true,
         "submodules": true,
         "type": "git",
@@ -61,10 +61,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795761588,
-        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "ref": "nixos-unstable",
-        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
