@@ -7,10 +7,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796349746,
-        "narHash": "sha256-8qRaWb6zlTNtE8VqUDfF4P7pDaUX28mzwXPzgXFaDt4=",
+        "lastModified": 1796484942,
+        "narHash": "sha256-Qij27Bo9ZKbmDE7TxeJwblwKwxI7RVRq0h8Rgl54cmI=",
         "ref": "refs/heads/main",
-        "rev": "0c276c85a07aad54c3bae41800bb303b201f97b0",
+        "rev": "5fc4d6040217c0ea355241b057abf44cc2b1a4a4",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/noctalia-dev/luciole"
