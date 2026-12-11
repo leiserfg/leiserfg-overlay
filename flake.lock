@@ -7,10 +7,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796484942,
-        "narHash": "sha256-Qij27Bo9ZKbmDE7TxeJwblwKwxI7RVRq0h8Rgl54cmI=",
+        "lastModified": 1796912008,
+        "narHash": "sha256-H9JtZpkWWjE2MiWTzySZHbEgytiay/io6oCPnd0v+NQ=",
         "ref": "refs/heads/main",
-        "rev": "5fc4d6040217c0ea355241b057abf44cc2b1a4a4",
+        "rev": "f340211d9660e7f456b5d427e2ae3c5f4ef3e91d",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/noctalia-dev/luciole"
@@ -24,10 +24,10 @@
     "nativenif": {
       "flake": false,
       "locked": {
-        "lastModified": 1796370868,
-        "narHash": "sha256-+bnFtdU6cYva3VlpGsJkYvqY8Ky06FBzgSD3B7DhQSw=",
+        "lastModified": 1796939526,
+        "narHash": "sha256-KFUw0NQ0gj78Fkdi2axwXkBWddKAnwmqZJlPY8AdlRk=",
         "ref": "refs/heads/master",
-        "rev": "d0525c6123d40cd47da89eebf5718268e46e1a3f",
+        "rev": "28e1c6f2e7dcf62c860dc882081cb40306c4b625",
         "shallow": true,
         "submodules": true,
         "type": "git",
@@ -43,10 +43,10 @@
     "nimony": {
       "flake": false,
       "locked": {
-        "lastModified": 1796379494,
-        "narHash": "sha256-aWyMEB61lFSP0X6aN2L/73lbvXbwm3QK/hTcC4c6294=",
+        "lastModified": 1796994514,
+        "narHash": "sha256-O/AeFAZkRmq/luZifh50EIdO8XKyTcwt1FyMl4YmGEM=",
         "ref": "refs/heads/master",
-        "rev": "c2fbdfceba7249aafc367408e2e15d2b9c9cb9c4",
+        "rev": "96b0e562e5f830ec46ad79ad4675d400223ee1b0",
         "shallow": true,
         "submodules": true,
         "type": "git",
@@ -61,10 +61,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
         "ref": "nixos-unstable",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
@@ -79,10 +79,10 @@
     "pytest-language-server": {
       "flake": false,
       "locked": {
-        "lastModified": 1795861193,
-        "narHash": "sha256-HLHKA7DU2Uz01a3ab3H3Cll3DMdJPaix9aDjJ2TyFRY=",
+        "lastModified": 1796552294,
+        "narHash": "sha256-XY1d9E0Z+0sqTKnksBAerkvCiaES6Ki6bMiINNYonOw=",
         "ref": "refs/heads/master",
-        "rev": "0f7ebe2a42f96f848e26019e69d41fb293477ef5",
+        "rev": "d3b41eede4eab126918319c26894d9873fe752a1",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/bellini666/pytest-language-server"
