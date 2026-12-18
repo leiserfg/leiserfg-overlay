@@ -26,12 +26,12 @@
 let
   pname = "eden-emulator";
   version = "0.2.0";
-  sha256 = "sha256-/gLKte3fkaTwLRbt6KeycXZQehguFclrZkcs2IzAUn4=";
+  sha256 = "sha256-OyZjwdtearYLA0dH9riZIVfsgCHBxqqs9hKE6w3XvEQ=";
 
   src = fetchurl {
 
     # url = "https://stable.eden-emu.dev/v0.2.0/Eden-Linux-v0.2.0-rog-ally-clang-pgo.AppImage";
-    url = "https://nightly.eden-emu.dev/v1796325034.4ddefde5e1/Eden-Linux-4ddefde5e1-steamdeck-clang-pgo.AppImage";
+    url = "https://nightly.eden-emu.dev/v1797395179.3726c5790d/Eden-Linux-3726c5790d-steamdeck-clang-pgo.AppImage";
     inherit sha256;
   };
 
