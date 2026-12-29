@@ -35,7 +35,7 @@ stdenv.mkDerivation {
     cp bin/arkham $out/bin/arkham
     
     # Install nifasm (it gets built in src/nifasm directory)
-    cp src/nifasm/nifasm $out/bin/nifasm
+    # cp src/nifasm/nifasm $out/bin/nifasm
     
     # Install ithaqua
     cp bin/jorogumo $out/bin/jorogumo
