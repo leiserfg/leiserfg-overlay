@@ -13,11 +13,6 @@
     flake = false;
   };
 
-  inputs.luciole = {
-    url = "git+https://github.com/noctalia-dev/luciole?shallow=1";
-    inputs.nixpkgs.follows = "nixpkgs";
-  };
-
   inputs.nimony = {
     url = "git+https://github.com/nim-lang/nimony?shallow=1&submodules=1";
     flake = false;
@@ -27,7 +22,6 @@
     url = "git+https://github.com/floooh/sokol-tools-bin?shallow=1&dir=bin/linux";
     flake = false;
   };
-
 
   inputs.raddebugger = {
     url = "git+https://github.com/EpicGames/raddebugger?shallow=1";
@@ -82,7 +76,6 @@
         # hyprland = inputs.hyprland.packages.x86_64-linux.default;
         eden-emu = pkgs.kdePackages.callPackage ./pkgs/torzu/eden_appimage.nix { };
         nimony = pkgs.callPackage ./pkgs/nimony { src = nimony; };
-        luciole = inputs.luciole.packages.x86_64-linux.default;
         sokol-shdc = pkgs.callPackage ./pkgs/sokol-tools { src = sokol-tools-bin; };
         kcd = pkgs.callPackage ./pkgs/kcd { };
         raddebugger = pkgs.callPackage ./pkgs/raddebugger { src = raddebugger; };
@@ -91,7 +84,9 @@
         # pixieditor = pkgs.callPackage ./pkgs/pixieditor/package.nix { };
         kitty = pkgs.callPackage ./pkgs/kitty/package.nix { };
         llama-cpp-vulkan = pkgs.callPackage ./pkgs/llama-cpp/package.nix { vulkanSupport = true; };
-        stable-diffusion-cpp-vulkan = pkgs.callPackage ./pkgs/stable-diffusion-cpp { vulkanSupport = true; };
+        stable-diffusion-cpp-vulkan = pkgs.callPackage ./pkgs/stable-diffusion-cpp {
+          vulkanSupport = true;
+        };
         # open-jai = pkgs.callPackage ./pkgs/open-jai { };
 
       };
@@ -114,7 +109,6 @@
           # wl_shimeji
           # pixieditor
           kitty
-          luciole
           llama-cpp-vulkan
           stable-diffusion-cpp-vulkan
           # open-jai
