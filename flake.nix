@@ -28,10 +28,6 @@
     flake = false;
   };
 
-  inputs.nativenif = {
-    url = "git+https://github.com/nim-lang/nativenif?shallow=1&submodules=1";
-    flake = false;
-  };
 
   inputs.raddebugger = {
     url = "git+https://github.com/EpicGames/raddebugger?shallow=1";
@@ -51,7 +47,6 @@
       pytest-language-server,
       nimony,
       sokol-tools-bin,
-      nativenif,
       raddebugger,
       ...
     }@inputs:
@@ -87,10 +82,6 @@
         # hyprland = inputs.hyprland.packages.x86_64-linux.default;
         eden-emu = pkgs.kdePackages.callPackage ./pkgs/torzu/eden_appimage.nix { };
         nimony = pkgs.callPackage ./pkgs/nimony { src = nimony; };
-        nativenif = pkgs.callPackage ./pkgs/nativenif {
-          src = nativenif;
-          nimony-src = nimony;
-        };
         luciole = inputs.luciole.packages.x86_64-linux.default;
         sokol-shdc = pkgs.callPackage ./pkgs/sokol-tools { src = sokol-tools-bin; };
         kcd = pkgs.callPackage ./pkgs/kcd { };
@@ -116,7 +107,6 @@
           # calepin
           pytest-language-server
           nimony
-          nativenif
           sokol-shdc
           kcd
           raddebugger
