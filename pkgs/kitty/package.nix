@@ -27,7 +27,6 @@
   xxhash,
   nerd-fonts,
   lcms2,
-  librsync,
   openssl,
   installShellFiles,
   dbus,
@@ -82,7 +81,6 @@ buildPythonApplication rec {
     ncurses
     simde
     lcms2
-    librsync
     matplotlib
     openssl.dev
     xxhash
