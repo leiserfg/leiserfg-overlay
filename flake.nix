@@ -28,6 +28,11 @@
     flake = false;
   };
 
+  inputs.watt = {
+    url = "github:NotAShelf/watt/refs/pull/139/head";
+    inputs.nixpkgs.follows = "nixpkgs";
+  };
+
   # inputs.hyprland = {
   #   url = "git+https://github.com/hyprwm/Hyprland/?shallow=1";
   #   inputs.nixpkgs.follows = "nixpkgs"; # I don't wanna use the cache
@@ -42,6 +47,7 @@
       nimony,
       sokol-tools-bin,
       raddebugger,
+      watt,
       ...
     }@inputs:
     let
@@ -72,6 +78,8 @@
           };
           cargoHash = "sha256-iXmdUHPyNzSBd+yayrobbbEdJn7/RJmWrOD3AfEQZuI=";
         });
+        # watt from PR https://github.com/NotAShelf/watt/pull/139
+        watt = watt.packages.${system}.default;
         # jpegli = pkgs.callPackage ./pkgs/jpgli { };
         # hyprland = inputs.hyprland.packages.x86_64-linux.default;
         eden-emu = pkgs.kdePackages.callPackage ./pkgs/torzu/eden_appimage.nix { };
@@ -105,6 +113,7 @@
           sokol-shdc
           kcd
           raddebugger
+          watt
           # jpegli
           # wl_shimeji
           # pixieditor

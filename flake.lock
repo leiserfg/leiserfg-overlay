@@ -1,45 +1,5 @@
 {
   "nodes": {
-    "luciole": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1798147730,
-        "narHash": "sha256-kaAXKUAAtqNYkIb3HJeMvbA5V65EkLpBl/z9vE4rkoo=",
-        "ref": "refs/heads/main",
-        "rev": "a464c8ffe9d1814eccd499f53a93901bef4ddc02",
-        "shallow": true,
-        "type": "git",
-        "url": "https://github.com/noctalia-dev/luciole"
-      },
-      "original": {
-        "shallow": true,
-        "type": "git",
-        "url": "https://github.com/noctalia-dev/luciole"
-      }
-    },
-    "nativenif": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1797589628,
-        "narHash": "sha256-jPMOhoPxQlGhjZG2B4H2XpWl4O1l9e7LXno5XVQsPj4=",
-        "ref": "refs/heads/master",
-        "rev": "29e86f2fe062193dbc6c4c61cb7e55ae027abdce",
-        "shallow": true,
-        "submodules": true,
-        "type": "git",
-        "url": "https://github.com/nim-lang/nativenif"
-      },
-      "original": {
-        "shallow": true,
-        "submodules": true,
-        "type": "git",
-        "url": "https://github.com/nim-lang/nativenif"
-      }
-    },
     "nimony": {
       "flake": false,
       "locked": {
@@ -112,13 +72,12 @@
     },
     "root": {
       "inputs": {
-        "luciole": "luciole",
-        "nativenif": "nativenif",
         "nimony": "nimony",
         "nixpkgs": "nixpkgs",
         "pytest-language-server": "pytest-language-server",
         "raddebugger": "raddebugger",
-        "sokol-tools-bin": "sokol-tools-bin"
+        "sokol-tools-bin": "sokol-tools-bin",
+        "watt": "watt"
       }
     },
     "sokol-tools-bin": {
@@ -138,6 +97,27 @@
         "shallow": true,
         "type": "git",
         "url": "https://github.com/floooh/sokol-tools-bin"
+      }
+    },
+    "watt": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797958488,
+        "narHash": "sha256-sRv1PDGZ+azAovTJS4d5s1j4XFXpufbwOT65exwOolk=",
+        "owner": "NotAShelf",
+        "repo": "watt",
+        "rev": "361a3f0d135adf130d2bec325b6ad65e1c5bb856",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NotAShelf",
+        "ref": "refs/pull/139/head",
+        "repo": "watt",
+        "type": "github"
       }
     }
   },
