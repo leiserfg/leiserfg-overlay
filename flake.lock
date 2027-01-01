@@ -3,10 +3,10 @@
     "nimony": {
       "flake": false,
       "locked": {
-        "lastModified": 1798157459,
-        "narHash": "sha256-wLM3s/aT7JikGNKa/MPUbxDNJUiMPz92Y17hzCm31S4=",
+        "lastModified": 1798744448,
+        "narHash": "sha256-Ag72/W7H117UuhCXLW7Ow7TWsQKZ5rXzbCHTkfnurL0=",
         "ref": "refs/heads/master",
-        "rev": "57a2d7d38247e7988128859d4c50f41fa08df27f",
+        "rev": "a44ed94fddf6b82dafacff19d8de2ca4ce1efc36",
         "shallow": true,
         "submodules": true,
         "type": "git",
@@ -21,10 +21,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798585937,
+        "narHash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs=",
         "ref": "nixos-unstable",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
@@ -39,10 +39,10 @@
     "pytest-language-server": {
       "flake": false,
       "locked": {
-        "lastModified": 1797677669,
-        "narHash": "sha256-Z/B4ULQOHVj5oTd5U2LoQ4q6WgaDV1cvUiViWVPvcho=",
+        "lastModified": 1798287766,
+        "narHash": "sha256-eVZqEPtsRWsyrDfUKIL0JReOJr8SqRGEVF6D9vInV44=",
         "ref": "refs/heads/master",
-        "rev": "6ac62a919e2d6e62d15d84d5cf96f972e1346e03",
+        "rev": "354cbf2f4b532b7135d4e9908ee1a6e0e2694d0a",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/bellini666/pytest-language-server"
