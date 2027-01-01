@@ -1,22 +1,16 @@
 {
   lib,
   rustPlatform,
-  fetchFromGitHub,
+  version,
+  src,
   versionCheckHook,
   nix-update-script,
 }:
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "zword";
-  version = "0.2.7";
+  inherit version src;
   __structuredAttrs = true;
-
-  src = fetchFromGitHub {
-    owner = "sai2fast";
-    repo = "zword";
-    tag = "v${finalAttrs.version}";
-    hash = "sha256-MJP6w0oiGqrdrUVV7hSsTHsCG0CEmIJdHESqAG5faIU=";
-  };
 
   cargoHash = "sha256-k+db2Hfhop+Lo/6zfBo2kHyFaYZ2XPkx38lO1fUCZlY=";
 
@@ -45,7 +39,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   meta = {
     description = "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes";
     homepage = "https://github.com/sai2fast/zword";
-    changelog = "https://github.com/sai2fast/zword/blob/${finalAttrs.src.tag}/CHANGELOG.md";
+    changelog = "https://github.com/sai2fast/zword/blob/v${finalAttrs.version}/CHANGELOG.md";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ drupol ];
     mainProgram = "zword";

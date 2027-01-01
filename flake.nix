@@ -58,7 +58,15 @@
       };
     in
     {
-      overlays.default = final: prev: {
+      overlays.default = final: prev: let
+        zwordVersion = "0.2.7";
+        zwordSrc = final.fetchFromGitHub {
+          owner = "sai2fast";
+          repo = "zword";
+          tag = "v${zwordVersion}";
+          hash = "sha256-MJP6w0oiGqrdrUVV7hSsTHsCG0CEmIJdHESqAG5faIU=";
+        };
+      in {
         # glslviewer = pkgs.callPackage ./pkgs/glslviewer {
         #   inherit (pkgs.darwin.apple_sdk.frameworks) Cocoa;
         # };
@@ -96,7 +104,14 @@
           vulkanSupport = true;
         };
         # open-jai = pkgs.callPackage ./pkgs/open-jai { };
-        zword = pkgs.callPackage ./pkgs/zword { };
+        zword = final.callPackage ./pkgs/zword {
+          version = zwordVersion;
+          src = zwordSrc;
+        };
+        zword-gui = final.callPackage ./pkgs/zword-gui {
+          version = zwordVersion;
+          src = zwordSrc;
+        };
       };
 
       packages.x86_64-linux = rec {
@@ -119,6 +134,7 @@
           # pixieditor
           kitty
           zword
+          zword-gui
           stable-diffusion-cpp-vulkan
           # open-jai
           ;
