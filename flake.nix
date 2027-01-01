@@ -91,12 +91,12 @@
         # wayscriber = pkgs.callPackage ./pkgs/wayscriber { };
         # pixieditor = pkgs.callPackage ./pkgs/pixieditor/package.nix { };
         kitty = pkgs.callPackage ./pkgs/kitty/package.nix { };
-        llama-cpp-vulkan = pkgs.callPackage ./pkgs/llama-cpp/package.nix { vulkanSupport = true; };
+        # llama-cpp-vulkan = pkgs.callPackage ./pkgs/llama-cpp/package.nix { vulkanSupport = true; };
         stable-diffusion-cpp-vulkan = pkgs.callPackage ./pkgs/stable-diffusion-cpp {
           vulkanSupport = true;
         };
         # open-jai = pkgs.callPackage ./pkgs/open-jai { };
-
+        zword = pkgs.callPackage ./pkgs/zword { };
       };
 
       packages.x86_64-linux = rec {
@@ -118,7 +118,7 @@
           # wl_shimeji
           # pixieditor
           kitty
-          llama-cpp-vulkan
+          zword
           stable-diffusion-cpp-vulkan
           # open-jai
           ;
