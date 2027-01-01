@@ -29,7 +29,7 @@
   };
 
   inputs.watt = {
-    url = "github:NotAShelf/watt/refs/pull/139/head";
+    url = "github:NotAShelf/watt/next";
     inputs.nixpkgs.follows = "nixpkgs";
   };
 
